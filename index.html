@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViewTube - Video Sharing Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <button class="menu-btn">☰</button>
+            <div class="logo">
+                <span class="logo-icon">▶</span>
+                <span class="logo-text">ViewTube</span>
+            </div>
+        </div>
+        <div class="nav-center">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search">
+                <button class="search-btn">🔍</button>
+            </div>
+        </div>
+        <div class="nav-right">
+            <button class="create-btn">+ Create</button>
+            <button class="notifications-btn">🔔</button>
+            <div class="user-avatar">U</div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="sidebar-item active">🏠 Home</div>
+            <div class="sidebar-item">⚡ Shorts</div>
+            <div class="sidebar-item">📺 Subscriptions</div>
+            <hr>
+            <div class="sidebar-item">📚 Library</div>
+            <div class="sidebar-item">🕐 History</div>
+            <div class="sidebar-item">▶️ Your videos</div>
+        </aside>
+
+        <main class="content">
+            <div class="chips">
+                <span class="chip active">All</span>
+                <span class="chip">Music</span>
+                <span class="chip">Gaming</span>
+                <span class="chip">News</span>
+                <span class="chip">Live</span>
+                <span class="chip">Sports</span>
+            </div>
+
+            <div class="video-grid" id="videoGrid">
+                <!-- Videos will be loaded here -->
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
